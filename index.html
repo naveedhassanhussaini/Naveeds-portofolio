@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Professional Profile Card</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        /* 1. Page Background with a Gradient */
+        body {
+            /* ADVANCED: Instead of one color, we use a Linear Gradient */
+            background: linear-gradient(135deg, #1eeb8e 0%, #13a362 100%);
+            font-family: 'Poppins', sans-serif; /* Using the Google Font */
+            display: flex;
+            justify-content: center;
+            align-items: center; /* This centers it perfectly vertically too */
+            min-height: 100vh;   /* Ensures the page is at least full screen height */
+            margin: 0;
+        }
+
+        /* 2. The Card Container */
+        .card {
+            background-color: white;
+            width: 350px;
+            padding: 40px 30px;
+            border-radius: 25px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+            text-align: center;
+            transition: transform 0.3s ease; /* Smooth movement for the whole card */
+        }
+
+        /* ADVANCED: Hover effect for the WHOLE card */
+        .card:hover {
+            transform: translateY(-10px); /* Card lifts up slightly when hovered */
+        }
+
+        /* 3. Image Placeholder (Advanced Shape) */
+        .profile-pic {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%; 
+    margin: 0 auto 20px;
+    border: 4px solid crimson;
+    
+    /* NEW STUFF BELOW */
+    background-image: url('naveed.jpg'); /* Replace this URL with your photo link */
+    background-size: cover;      /* This ensures the photo fills the whole circle */
+    background-position: center;  /* This centers the face in the circle */
+}
+        h1 {
+            color: #333;
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            color: #777;
+            font-size: 14px;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+
+        /* 4. Advanced Button Design */
+        button {
+            background-color: crimson;
+            color: white;
+            border: none;
+            width: 100%; /* Button takes full width of the card padding */
+            padding: 15px;
+            border-radius: 12px;
+            font-size: 16px;
+            font-weight: 600;
+            letter-spacing: 1px; /* Adds space between letters */
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(220, 20, 60, 0.3);
+        }
+
+        button:hover {
+            background-color: #0a0404; /* Changes to dark grey/black on hover */
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="profile-pic"></div>
+        
+        <h1>Naveed Hassan </h1>
+        <p>Full Stack Developer in training. Currently mastering the art of UI/UX design with HTML and CSS. Every day is a new step forward.</p>
+        
+        <button>Follow Profile</button>
+    </div>
+
+</body>
+</html>
